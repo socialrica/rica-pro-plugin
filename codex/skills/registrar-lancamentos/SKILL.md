@@ -1,9 +1,11 @@
 ---
 name: registrar-lancamentos
-description: Cria, corrige e remove lançamentos manuais de um cliente da Rica Pro a pedido do planejador, inclusive parcelados e recorrentes. Use quando ele quiser registrar uma transação ou ajustar um lançamento após conferir os dados.
+description: Cria, corrige e remove lançamentos manuais de um cliente da Rica Pro a pedido do planejador, inclusive parcelados e recorrentes. Use quando ele quiser registrar uma transação ou ajustar um lançamento após conferir os dados. Record, correct and remove transactions.
 ---
 
 # Registrar lançamentos
+
+Responda no idioma da conversa. Use os nomes de categorias e caixas (budget groups) devolvidos pela Rica. Preserve nomes personalizados, IDs, códigos e a moeda de cada valor. Ao preparar material para o cliente, siga o idioma do destinatário quando informado.
 
 Confirme o cliente na carteira e confira a permissão de alteração. Ajude o planejador a registrar lançamentos informativos na estrutura escolhida.
 

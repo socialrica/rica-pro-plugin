@@ -1,9 +1,11 @@
 ---
 name: primeiros-passos
-description: Conecta a Rica Pro, confere o acesso à carteira e resolve erros de login, plano, permissão ou cliente. Use na primeira vez que o planejador usa a Rica Pro, quando as ferramentas da Rica Pro não aparecerem na sessão, quando uma delas responder com erro ou quando ele perguntar o que a Rica Pro faz.
+description: Conecta a Rica Pro, confere o acesso à carteira e resolve erros de login, plano, permissão ou cliente. Use na primeira vez que o planejador usa a Rica Pro, quando as ferramentas da Rica Pro não aparecerem na sessão, quando uma delas responder com erro ou quando ele perguntar o que a Rica Pro faz. Connect your account or troubleshoot sign-in, plans and permissions.
 ---
 
 # Primeiros passos com a Rica Pro
+
+Responda no idioma da conversa. Use os nomes de categorias e caixas (budget groups) devolvidos pela Rica. Preserve nomes personalizados, IDs, códigos e a moeda de cada valor. Ao preparar material para o cliente, siga o idioma do destinatário quando informado.
 
 A Rica Pro dá acesso à carteira do planejador: clientes, estruturas, lançamentos, objetivos, metas, categorias e caixas. A autenticação acontece na página oficial da Rica aberta pelo aplicativo. Nunca peça senha ou código de autenticação na conversa.
 

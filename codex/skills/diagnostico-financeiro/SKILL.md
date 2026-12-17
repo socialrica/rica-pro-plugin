@@ -1,9 +1,11 @@
 ---
 name: diagnostico-financeiro
-description: Ajuda o planejador a montar o diagnóstico financeiro de um cliente da Rica Pro. Use para analisar fluxo de caixa, gastos, patrimônio, projeções e proteção de renda com dados cadastrados.
+description: Ajuda o planejador a montar o diagnóstico financeiro de um cliente da Rica Pro. Use para analisar fluxo de caixa, gastos, patrimônio, projeções e proteção de renda com dados cadastrados. Review a client’s finances, cash flow, savings and objectives.
 ---
 
 # Diagnóstico financeiro do cliente
+
+Responda no idioma da conversa. Use os nomes de categorias e caixas (budget groups) devolvidos pela Rica. Preserve nomes personalizados, IDs, códigos e a moeda de cada valor. Ao preparar material para o cliente, siga o idioma do destinatário quando informado.
 
 Confirme o cliente na lista da carteira antes de consultar a estrutura. Use o resumo da sessão e as listas de pessoas, projetos, contas e cartões para entender a quem pertencem os dados.
 

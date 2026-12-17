@@ -1,9 +1,11 @@
 ---
 name: revisar-carteira
-description: Ajuda o planejador a revisar a carteira na Rica Pro e definir as prioridades da semana. Use quando ele pedir uma visão geral dos clientes, dos acompanhamentos em aberto ou dos próximos atendimentos.
+description: Ajuda o planejador a revisar a carteira na Rica Pro e definir as prioridades da semana. Use quando ele pedir uma visão geral dos clientes, dos acompanhamentos em aberto ou dos próximos atendimentos. Review clients in the financial planner’s practice.
 ---
 
 # Revisar a carteira
+
+Responda no idioma da conversa. Use os nomes de categorias e caixas (budget groups) devolvidos pela Rica. Preserve nomes personalizados, IDs, códigos e a moeda de cada valor. Ao preparar material para o cliente, siga o idioma do destinatário quando informado.
 
 ## Levantar as prioridades
 

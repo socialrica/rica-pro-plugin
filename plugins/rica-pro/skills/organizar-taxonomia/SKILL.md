@@ -1,9 +1,11 @@
 ---
 name: organizar-taxonomia
-description: Ajuda o planejador a consultar e organizar categorias, conceitos e caixas de um cliente da Rica Pro ou do catálogo da consultoria. Use também quando ele pedir templates ou quiser padronizar a taxonomia.
+description: Ajuda o planejador a consultar e organizar categorias, conceitos e caixas de um cliente da Rica Pro ou do catálogo da consultoria. Use também quando ele pedir templates ou quiser padronizar a taxonomia. Manage categories, rules, budget groups, translations and templates for clients and the planning practice.
 ---
 
 # Categorias, conceitos, caixas e templates
+
+Responda no idioma da conversa. Use os nomes de categorias e caixas (budget groups) devolvidos pela Rica. Preserve nomes personalizados, IDs, códigos e a moeda de cada valor. Ao preparar material para o cliente, siga o idioma do destinatário quando informado. Para cadastrar ou editar um nome, inclua no objeto `dados` o campo `idiomaNome` com `pt-BR` ou `en-US` e use o ID do item existente para adicionar uma tradução. Nunca crie outro item para traduzir. Mude só o idioma pedido, sem revisar ou sugerir mudanças nos demais idiomas.
 
 Confirme se o pedido é sobre a estrutura de um cliente ou sobre o catálogo da consultoria. Se for a estrutura, confirme o cliente na carteira antes de consultar. Use a ferramenta que corresponde tanto ao item quanto ao local escolhido.
 

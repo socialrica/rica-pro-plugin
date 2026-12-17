@@ -1,9 +1,11 @@
 ---
 name: objetivos-e-metas
-description: Ajuda o planejador a consultar, criar e ajustar objetivos, realizações e metas financeiras ou de hábito de um cliente da Rica Pro. Use também para acompanhar o ciclo atual ou remover um item após confirmação.
+description: Ajuda o planejador a consultar, criar e ajustar objetivos, realizações e metas financeiras ou de hábito de um cliente da Rica Pro. Use também para acompanhar o ciclo atual ou remover um item após confirmação. Manage client objectives, goals and habits.
 ---
 
 # Objetivos, realizações e metas
+
+Responda no idioma da conversa. Use os nomes de categorias e caixas (budget groups) devolvidos pela Rica. Preserve nomes personalizados, IDs, códigos e a moeda de cada valor. Ao preparar material para o cliente, siga o idioma do destinatário quando informado.
 
 Confirme primeiro o cliente na carteira do planejador. Consulte os objetivos, as realizações, as metas e os ciclos gravados que a pergunta pedir. Para metas financeiras, informe valores e caixas. Para hábitos, informe vezes por ciclo, nota e marcações disponíveis. O andamento atual dos hábitos vem na consulta de metas.
 
