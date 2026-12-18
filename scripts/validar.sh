@@ -60,6 +60,14 @@ if mcp_claude != {"mcpServers": {"rica-pro": {"type": "http", "url": url_c}}}:
 if not isinstance(url_c, str) or url_c != url_o or not url_c.startswith("https://"):
     erros.append(f"URL do conector diferente ou fora de https: {url_c} x {url_o}")
 
+# A OpenAI exige os três endereços explícitos mesmo com registro dinâmico.
+auth = mcp_openai.get("mcpServers", {}).get("rica-pro", {}).get("extensions", {}).get("com.openai", {}).get("auth", {})
+if auth.get("type") != "oauth" or auth.get("client", {}).get("mode") != "dcr":
+    erros.append("O conector da OpenAI deve usar OAuth com registro dinâmico")
+for campo, rota in (("authorizationUrl", "authorize"), ("tokenUrl", "token"), ("registrationUrl", "register")):
+    if auth.get(campo) != f"https://pro.mcp.rica.com.br/oauth/{rota}":
+        erros.append(f"Endereço OAuth inválido ou ausente em {campo}")
+
 iface = openai.get("extensions", {}).get("com.openai", {}).get("interface", {})
 if len(iface.get("shortDescription", "")) > 30:
     erros.append("interface.shortDescription passa de 30 caracteres (limite do painel da OpenAI)")
