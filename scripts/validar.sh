@@ -36,8 +36,8 @@ if not app_id.startswith("asdk_app_"):
     erros.append(".app.json sem o id do app aprovado (asdk_app_...)")
 if codex.get("apps") != "./.app.json":
     erros.append(".codex-plugin/plugin.json precisa de apps = ./.app.json")
-if openai.get("extensions", {}).get("com.openai", {}).get("apps") != "./.app.json":
-    erros.append("openai/plugin.json precisa de extensions.com.openai.apps = ./.app.json")
+if "apps" in openai.get("extensions", {}).get("com.openai", {}):
+    erros.append("O vínculo .app.json é exclusivo do Codex e não pode entrar no ZIP da OpenAI")
 ler(raiz / ".claude-plugin/marketplace.json")
 marketplace_codex = ler(raiz / ".agents/plugins/marketplace.json")
 entradas = marketplace_codex.get("plugins", [])

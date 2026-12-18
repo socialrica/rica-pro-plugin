@@ -10,6 +10,7 @@ As análises apresentam informações da Rica. A avaliação profissional, as re
 
 - **Conector Rica Pro** com as consultas e alterações da carteira autorizadas para o planejador.
 - **Skills** com os roteiros do planejador:
+  - `agentes` — Consulte agentes da consultoria ou de um cliente e prepare uma simulação para o cliente escolhido.
   - `primeiros-passos`: conectar, conferir o acesso e resolver erros;
   - `preparar-atendimento`: pauta, consultas durante a reunião e resumo depois;
   - `revisar-carteira`: prioridades da semana, pipeline, atendimentos e Office;
@@ -30,8 +31,13 @@ O pacote contém instruções em texto e um conector remoto operado pela Social 
 
 O conector registra lançamentos informativos. A Rica Pro não movimenta dinheiro nem envia mensagens em nome do planejador.
 
+## Agentes
+
+Consulte agentes da consultoria ou de um cliente e prepare uma simulação para o cliente escolhido. A prévia, quando disponível, não envia mensagens nem altera dados. Para criar, editar ou ativar o agente, confirme o plano na Central da Rica. Se a ferramenta estiver indisponível, peça o texto para levar à Central.
+
 ## Experimente na conversa
 
+- Simule para Marina da Família Costa um agente que pergunte pelo WhatsApp o que ela comprou quando aparecer Pix no nome do lançamento e reavalie a categoria com a resposta.
 - Liste meus clientes na Rica Pro.
 - Prepare a pauta da reunião com a Família Costa para este mês, sem alterar nada.
 - Compare os gastos da Família Costa com restaurantes nos últimos três meses.

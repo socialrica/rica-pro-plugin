@@ -15,6 +15,10 @@ A Rica Pro dá acesso à carteira do planejador: clientes, estruturas, lançamen
 2. Se a lista vier, a conexão está pronta. Diga em uma frase o que dá para fazer: preparar atendimentos, revisar a carteira, registrar lançamentos, montar objetivos e metas e organizar categorias e caixas.
 3. Se vier erro, use a tabela abaixo.
 
+## Agentes
+
+Consulte agentes da consultoria ou de um cliente e prepare uma simulação para o cliente escolhido. A prévia, quando disponível, não envia mensagens nem altera dados. Para criar, editar ou ativar o agente, confirme o plano na Central da Rica. Use a skill `agentes`. Se a sessão não oferecer `montar_agente_cliente`, entregue o pedido em texto para a Central e informe que a simulação não foi executada.
+
 ## Se as ferramentas da Rica Pro não aparecerem
 
 Sem `listar_clientes` disponível, a conexão ainda não foi autorizada. Os dados da Rica só vêm pelo conector: não abra a Rica no navegador nem tente ler as telas para responder.

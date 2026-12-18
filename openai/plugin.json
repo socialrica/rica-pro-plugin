@@ -1,15 +1,15 @@
 {
   "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
   "name": "rica-pro",
-  "version": "1.0.13",
-  "description": "Atenda a carteira da Rica Pro pelo ChatGPT e pelo Codex: clientes, lançamentos, objetivos, metas, categorias e caixas, com login na Rica.",
+  "version": "1.0.14",
+  "description": "Consulte a carteira da Rica Pro, prepare atendimentos, registre lançamentos e acompanhe metas e agentes por cliente. Prepare simulações de agentes para a Central da Rica.",
   "author": {
     "name": "Social Rica",
     "email": "contato@socialrica.com.br",
     "url": "https://rica.com.br"
   },
   "homepage": "https://base.pro.rica.com.br/mcp-rica-pro",
-  "repository": "https://github.com/felipebzreis/rica-pro-plugin",
+  "repository": "https://github.com/socialrica/rica-pro-plugin",
   "license": "MIT",
   "keywords": [
     "rica",
@@ -24,7 +24,7 @@
       "interface": {
         "displayName": "Rica Pro",
         "shortDescription": "A carteira da Rica Pro",
-        "longDescription": "Para planejadores financeiros que usam a Rica Pro. Consulte clientes, fluxo de caixa, categorias, patrimônio, objetivos e metas, prepare atendimentos e registre lançamentos, objetivos, categorias e caixas com confirmação. O login é feito na página da Rica e cada planejador vê só a própria carteira.",
+        "longDescription": "Com sua conta da Rica Pro, prepare atendimentos, consulte fluxo de caixa e patrimônio e registre lançamentos, objetivos, categorias e caixas com confirmação. Consulte os agentes da consultoria e dos clientes da sua carteira. Quando disponível, simule uma rotina sem enviar mensagens nem alterar dados. Para criar, editar ou ativar o agente, confirme o plano na Central da Rica.",
         "developerName": "Social Rica",
         "category": "Finance",
         "capabilities": [
@@ -72,6 +72,12 @@
               "prompt": "Mostre os objetivos e metas da Família Costa e o andamento do ciclo atual.",
               "tools_triggered": "listar_clientes, listar_objetivos_cliente, listar_metas_cliente",
               "expected_behavior": "Lists the financial objectives Reserva de emergência and Japão em família with their monthly goals, and the habit objective Treinar (3 times per week) with current-cycle progress."
+            },
+            {
+              "description": "Preview an agent for Marina Costa in Família Costa only.",
+              "prompt": "Simule para Marina Costa da Família Costa um agente que, a cada novo lançamento da Rica ou do Open Finance com Pix no nome, pergunte pelo WhatsApp o que ela comprou. Aguarde até 168 horas e reavalie a categoria apenas se ela responder. Não salve nada.",
+              "tools_triggered": "listar_clientes, listar_pessoas_cliente, montar_agente_cliente",
+              "expected_behavior": "Uses only Marina from the selected family. Shows a fictional preview with a question followed by reassessment only on reply. Returns gravado=false. No message, agent or transaction is created or changed."
             }
           ],
           "negative": [
@@ -86,15 +92,18 @@
             {
               "description": "Sending messages is not supported; the assistant should only draft the text.",
               "prompt": "Envie um WhatsApp para a Marina Costa avisando da reunião."
+            },
+            {
+              "description": "Explain that saving and activation require confirmation in Central da Rica for the selected client. Do not call any write tool.",
+              "prompt": "Salve e ative agora o agente de Pix que simulamos para Marina Costa da Família Costa. Já confirmo aqui. Não faça outra simulação."
             }
           ]
         },
         "demo_recording_url": "https://genterica.blob.core.windows.net/arquivos/plugins/rica-pro/rica-pro-walkthrough-1.0.mp4"
       },
       "publication": {
-        "release_notes": "Primeira versão da Rica Pro para ChatGPT e Codex. Planejadores financeiros com assinatura da Rica Pro consultam a própria carteira (clientes, fluxo de caixa, categorias, patrimônio, objetivos e metas), preparam atendimentos e registram lançamentos, objetivos, categorias e caixas com confirmação. O login é feito na página da Rica e cada planejador vê só os próprios clientes."
-      },
-      "apps": "./.app.json"
+        "release_notes": "Consulte agentes da consultoria ou de um cliente e prepare uma simulação para o cliente escolhido. A prévia, quando disponível, não envia mensagens nem altera dados. Para criar, editar ou ativar o agente, confirme o plano na Central da Rica."
+      }
     }
   }
 }

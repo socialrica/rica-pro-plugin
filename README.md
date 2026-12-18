@@ -4,6 +4,12 @@ Este repositório traz o plugin **Rica Pro**, para planejadores financeiros que 
 
 O [README do pacote](plugins/rica-pro) descreve o acesso aos dados e traz exemplos para usar na conversa.
 
+## Agentes
+
+Consulte agentes da consultoria ou de um cliente e prepare uma simulação para o cliente escolhido. A prévia, quando disponível, não envia mensagens nem altera dados. Para criar, editar ou ativar o agente, confirme o plano na Central da Rica. [Confira o passo a passo](https://base.pro.rica.com.br/agentes/).
+
+> Simule para Marina da Família Costa um agente que pergunte pelo WhatsApp o que ela comprou quando aparecer Pix no nome do lançamento e reavalie a categoria com a resposta.
+
 ## Instalar no Claude Code
 
 ```text

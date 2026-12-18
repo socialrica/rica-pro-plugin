@@ -1,8 +1,8 @@
 {
   "name": "rica-pro",
   "displayName": "Rica Pro",
-  "version": "1.0.13",
-  "description": "Atenda a carteira da Rica Pro pelo Claude: clientes, lançamentos, objetivos, metas, categorias e caixas, com login na Rica.",
+  "version": "1.0.14",
+  "description": "Consulte a carteira da Rica Pro, prepare atendimentos, registre lançamentos e acompanhe metas e agentes por cliente. Prepare simulações de agentes para a Central da Rica.",
   "author": {
     "name": "Social Rica",
     "url": "https://rica.com.br"

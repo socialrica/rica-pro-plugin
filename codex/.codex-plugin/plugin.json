@@ -1,7 +1,7 @@
 {
   "name": "rica-pro",
-  "version": "1.0.13",
-  "description": "Atenda a carteira da Rica Pro pelo ChatGPT e pelo Codex: clientes, lançamentos, objetivos, metas, categorias e caixas, com login na Rica.",
+  "version": "1.0.14",
+  "description": "Consulte a carteira da Rica Pro, prepare atendimentos, registre lançamentos e acompanhe metas e agentes por cliente. Prepare simulações de agentes para a Central da Rica.",
   "author": {
     "name": "Social Rica",
     "email": "contato@socialrica.com.br",
@@ -28,7 +28,7 @@
   "interface": {
     "displayName": "Rica Pro",
     "shortDescription": "A carteira da Rica Pro",
-    "longDescription": "Para planejadores financeiros que usam a Rica Pro. Consulte clientes, fluxo de caixa, categorias, patrimônio, objetivos e metas, prepare atendimentos e registre lançamentos, objetivos, categorias e caixas com confirmação. O login é feito na página da Rica e cada planejador vê só a própria carteira.",
+    "longDescription": "Com sua conta da Rica Pro, prepare atendimentos, consulte fluxo de caixa e patrimônio e registre lançamentos, objetivos, categorias e caixas com confirmação. Consulte os agentes da consultoria e dos clientes da sua carteira. Quando disponível, simule uma rotina sem enviar mensagens nem alterar dados. Para criar, editar ou ativar o agente, confirme o plano na Central da Rica.",
     "developerName": "Social Rica",
     "category": "Finance",
     "capabilities": [
