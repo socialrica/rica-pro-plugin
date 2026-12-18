@@ -1,7 +1,7 @@
 {
   "name": "rica-pro",
-  "version": "1.0.14",
-  "description": "Consulte a carteira da Rica Pro, prepare atendimentos, registre lançamentos e acompanhe metas e agentes por cliente. Prepare simulações de agentes para a Central da Rica.",
+  "version": "1.0.15",
+  "description": "Consulte a carteira, registre lançamentos e organize metas por cliente. Exclusões e mudanças sensíveis exigem aprovação na Rica. O titular revisa e autoriza o valor do Serasa na Rica.",
   "author": {
     "name": "Social Rica",
     "email": "contato@socialrica.com.br",
@@ -28,7 +28,7 @@
   "interface": {
     "displayName": "Rica Pro",
     "shortDescription": "A carteira da Rica Pro",
-    "longDescription": "Com sua conta da Rica Pro, prepare atendimentos, consulte fluxo de caixa e patrimônio e registre lançamentos, objetivos, categorias e caixas com confirmação. Consulte os agentes da consultoria e dos clientes da sua carteira. Quando disponível, simule uma rotina sem enviar mensagens nem alterar dados. Para criar, editar ou ativar o agente, confirme o plano na Central da Rica.",
+    "longDescription": "Consulte os clientes vinculados, prepare atendimentos e simule agentes. Crie e edite lançamentos, objetivos, categorias, caixas e templates. Essas gravações são imediatas. Exclusões, edição de realizações e criação ou edição de metas exigem aprovação na Rica. Metas podem programar mensagens. O pedido Serasa fica pendente. Só o titular pode autorizar o valor na sessão autenticada da Rica.",
     "developerName": "Social Rica",
     "category": "Finance",
     "capabilities": [

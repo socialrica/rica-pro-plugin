@@ -24,3 +24,11 @@ Combine a frequência com o planejador. As opções são diária, semanal, quinz
 Antes de remover, mostre o cliente, o item e o que sai junto. Um objetivo leva suas realizações e metas e, quando comportamental, suas marcações. Uma realização leva as metas do processo. Uma meta financeira leva seus ciclos e avisos. Uma meta comportamental leva suas marcações. Faça a remoção somente após o consentimento explícito e use a confirmação pedida pelo conector.
 
 Em caso de erro de validação, mostre a mensagem da Rica, confira o item ou o campo indicado e só então repita a operação.
+
+## Revisão na Rica
+
+Mostre o cliente ou catálogo, o item, as dependências e o efeito e espere uma resposta afirmativa do planejador. Para remover, comece com `confirmar=false`. Entregue o link de revisão da Rica ao planejador. Ele entra com a própria conta e pode cancelar ou autorizar aquela ação. Só após a aprovação na Rica e a resposta afirmativa do planejador, repita os mesmos dados. Use `confirmar=true` apenas nas remoções. A autorização vale uma vez por até dez minutos. Uma resposta de revisão pendente não indica execução.
+
+## Avisos
+
+Mostre o destinatário, o canal, os dias, o horário e a orientação. Os avisos podem gerar mensagens por push, WhatsApp ou e-mail. Espere a resposta explícita da pessoa antes de programar. Criar e editar metas e editar realizações exigem aprovação na Rica. Mostre a revisão e aguarde a aprovação e a resposta explícita antes de repetir os mesmos dados. Remover um processo pode apagar suas metas.

@@ -30,3 +30,7 @@ Mostre as consequências antes de pedir a confirmação. Se precisar medir o uso
 - Ao remover um template, as estruturas já criadas a partir dele são preservadas.
 
 Use a confirmação pedida pelo conector somente depois do consentimento explícito. Se a Rica informar conflito de nome, referência ou limite, mostre a mensagem e atualize a consulta antes de tentar de novo.
+
+## Revisão na Rica
+
+Mostre o cliente ou catálogo, o item, as dependências e o efeito e espere uma resposta afirmativa do planejador. Para remover, comece com `confirmar=false`. Entregue o link de revisão da Rica ao planejador. Ele entra com a própria conta e pode cancelar ou autorizar aquela ação. Só após a aprovação na Rica e a resposta afirmativa do planejador, repita os mesmos dados. Use `confirmar=true` apenas nas remoções. A autorização vale uma vez por até dez minutos. Uma resposta de revisão pendente não indica execução.

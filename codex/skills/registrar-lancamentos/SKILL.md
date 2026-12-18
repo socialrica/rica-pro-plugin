@@ -26,3 +26,7 @@ Use o período para localizar o lançamento e mostre o valor ou campo atual e a 
 Mostre o lançamento e peça confirmação explícita para a remoção. Use a confirmação pedida pelo conector somente depois do consentimento. Os outros lançamentos da série são preservados.
 
 Confira o resultado em Lançamentos no Estúdio. O histórico mostra a origem Rica MCP. Os agentes de novo lançamento que o cliente configurou podem reagir à criação.
+
+## Revisão na Rica
+
+Mostre o cliente ou catálogo, o item, as dependências e o efeito e espere uma resposta afirmativa do planejador. Para remover, comece com `confirmar=false`. Entregue o link de revisão da Rica ao planejador. Ele entra com a própria conta e pode cancelar ou autorizar aquela ação. Só após a aprovação na Rica e a resposta afirmativa do planejador, repita os mesmos dados. Use `confirmar=true` apenas nas remoções. A autorização vale uma vez por até dez minutos. Uma resposta de revisão pendente não indica execução.

@@ -1,8 +1,8 @@
 {
   "name": "rica-pro",
   "displayName": "Rica Pro",
-  "version": "1.0.14",
-  "description": "Consulte a carteira da Rica Pro, prepare atendimentos, registre lançamentos e acompanhe metas e agentes por cliente. Prepare simulações de agentes para a Central da Rica.",
+  "version": "1.0.15",
+  "description": "Consulte a carteira, registre lançamentos e organize metas por cliente. Exclusões e mudanças sensíveis exigem aprovação na Rica. O titular revisa e autoriza o valor do Serasa na Rica.",
   "author": {
     "name": "Social Rica",
     "url": "https://rica.com.br"

@@ -4,6 +4,10 @@ Este repositório traz o plugin **Rica Pro**, para planejadores financeiros que 
 
 O [README do pacote](plugins/rica-pro) descreve o acesso aos dados e traz exemplos para usar na conversa.
 
+## Antes de conectar
+
+Consulte os clientes vinculados, prepare atendimentos e simule agentes. Crie e edite lançamentos, objetivos, categorias, caixas e templates. Essas gravações são imediatas. Exclusões, edição de realizações e criação ou edição de metas exigem aprovação na Rica. Metas podem programar mensagens. O pedido Serasa fica pendente. Só o titular pode autorizar o valor na sessão autenticada da Rica. Consulte os [efeitos e as instruções de autorização](plugins/rica-pro/README.md).
+
 ## Agentes
 
 Consulte agentes da consultoria ou de um cliente e prepare uma simulação para o cliente escolhido. A prévia, quando disponível, não envia mensagens nem altera dados. Para criar, editar ou ativar o agente, confirme o plano na Central da Rica. [Confira o passo a passo](https://base.pro.rica.com.br/agentes/).

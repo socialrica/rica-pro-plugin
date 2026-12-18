@@ -21,7 +21,7 @@ As análises apresentam informações da Rica. A avaliação profissional, as re
 
 ## Como o acesso funciona
 
-Selecione Rica Pro nas conexões do aplicativo e entre na página de autenticação da Rica por OAuth com PKCE. A senha permanece com a Rica. A permissão de consulta permite ler dados da carteira. A de alteração permite gravar mudanças depois que o planejador confere o cliente, os dados e o impacto e confirma.
+Selecione Rica Pro nas conexões do aplicativo e entre na página de autenticação da Rica por OAuth com PKCE. A senha permanece com a Rica. A permissão de consulta permite ler os dados autorizados. A de alteração permite gravar mudanças e preparar pedidos.
 
 Para cortar o acesso, remova ou desconecte a Rica Pro no aplicativo.
 
@@ -29,7 +29,21 @@ Para cortar o acesso, remova ou desconecte a Rica Pro no aplicativo.
 
 O pacote contém instruções em texto e um conector remoto operado pela Social Rica Ltda. As ferramentas enviam ao conector os dados necessários para cada consulta ou alteração autorizada. As respostas podem trazer dados financeiros dos clientes da carteira para a conversa, com e-mails mascarados. Tokens bancários, documentos completos e dados de pagamento ficam fora dessas respostas. O aplicativo de IA aplica suas próprias regras à conversa.
 
-O conector registra lançamentos informativos. A Rica Pro não movimenta dinheiro nem envia mensagens em nome do planejador.
+## Alterações e mensagens
+
+Os lançamentos são registros de planejamento. A criação pode acionar agentes configurados pelo cliente. Chamadas de criação e edição em geral gravam imediatamente, incluindo o nome de usuário do planejador, o Rica Confere, a reserva de emergência e o catálogo da consultoria. Mostre o destino e o efeito antes de pedir autorização.
+
+É possível excluir lançamentos, objetivos, realizações, metas, categorias, conceitos, caixas e templates. Essas exclusões exigem revisão na Rica. Editar uma realização também exige revisão, pois retirar o processo pode apagar metas vinculadas. Criar ou editar metas passa pela mesma revisão e pode programar avisos por push, WhatsApp ou e-mail ao cliente. Não há envio livre de mensagens pelo conector.
+
+Mostre o cliente ou catálogo, o item, as dependências e o efeito e espere uma resposta afirmativa do planejador. Para remover, comece com `confirmar=false`. Entregue o link de revisão da Rica ao planejador. Ele entra com a própria conta e pode cancelar ou autorizar aquela ação. Só após a aprovação na Rica e a resposta afirmativa do planejador, repita os mesmos dados. Use `confirmar=true` apenas nas remoções. A autorização vale uma vez por até dez minutos. Uma resposta de revisão pendente não indica execução.
+
+## Relatório Serasa e pagamentos
+
+Com autorização para consultar a pessoa, use as ferramentas de leitura para ver os relatórios já emitidos. Para preparar uma nova consulta paga, mostre quem será consultado e quem paga. Aguarde o pedido explícito do usuário antes de chamar `solicitar_serasa_cliente`. A ferramenta grava uma proposta por até 24 horas. Não peça CPF, cartão, senha nem código na conversa. Se faltar CPF, o cadastro é feito na Rica.
+
+O titular da estrutura recebe um aviso na web. Em **Conta › Consumo › Serasa**, ele pode recusar ou revisar o serviço, o beneficiário, o valor, a moeda, o pagador e o cartão. A autorização é dada na sessão autenticada da Rica. Um “sim” na conversa não autoriza pagamento. Depois do pagamento a Rica consulta a Serasa e salva o relatório na estrutura. Vale o limite de uma consulta por CPF a cada 30 dias. Não use o relatório para decidir crédito ou elegibilidade.
+
+Não trate uma proposta como compra concluída. Se as condições mudarem, solicite nova revisão. Nunca aprove por outra pessoa nem use automações para contratar serviços.
 
 ## Agentes
 
