@@ -1,7 +1,7 @@
 {
   "name": "rica-pro",
-  "version": "1.0.15",
-  "description": "Consulte a carteira, registre lançamentos e organize metas por cliente. Exclusões e mudanças sensíveis exigem aprovação na Rica. O titular revisa e autoriza o valor do Serasa na Rica.",
+  "version": "1.0.16",
+  "description": "Consulte a carteira, registre lançamentos e organize metas por cliente. Exclusões e mudanças sensíveis exigem aprovação na Rica. Para o Serasa, consulte somente relatórios já emitidos.",
   "author": {
     "name": "Social Rica",
     "email": "contato@socialrica.com.br",
@@ -28,7 +28,7 @@
   "interface": {
     "displayName": "Rica Pro",
     "shortDescription": "A carteira da Rica Pro",
-    "longDescription": "Consulte os clientes vinculados, prepare atendimentos e simule agentes. Crie e edite lançamentos, objetivos, categorias, caixas e templates. Essas gravações são imediatas. Exclusões, edição de realizações e criação ou edição de metas exigem aprovação na Rica. Metas podem programar mensagens. O pedido Serasa fica pendente. Só o titular pode autorizar o valor na sessão autenticada da Rica.",
+    "longDescription": "Consulte os clientes vinculados, prepare atendimentos e simule agentes. Crie e edite lançamentos, objetivos, categorias, caixas e templates. Essas gravações são imediatas. Exclusões, edição de realizações e criação ou edição de metas exigem aprovação na Rica. Metas podem programar mensagens. O plugin permite ler e comparar relatórios Serasa já emitidos. Novos pedidos ficam no Estúdio da Rica Pro.",
     "developerName": "Social Rica",
     "category": "Finance",
     "capabilities": [

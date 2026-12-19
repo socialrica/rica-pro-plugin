@@ -6,7 +6,7 @@ O [README do pacote](plugins/rica-pro) descreve o acesso aos dados e traz exempl
 
 ## Antes de conectar
 
-Consulte os clientes vinculados, prepare atendimentos e simule agentes. Crie e edite lançamentos, objetivos, categorias, caixas e templates. Essas gravações são imediatas. Exclusões, edição de realizações e criação ou edição de metas exigem aprovação na Rica. Metas podem programar mensagens. O pedido Serasa fica pendente. Só o titular pode autorizar o valor na sessão autenticada da Rica. Consulte os [efeitos e as instruções de autorização](plugins/rica-pro/README.md).
+Consulte os clientes vinculados, prepare atendimentos e simule agentes. Crie e edite lançamentos, objetivos, categorias, caixas e templates. Essas gravações são imediatas. Exclusões, edição de realizações e criação ou edição de metas exigem aprovação na Rica. Metas podem programar mensagens. O plugin permite ler e comparar relatórios Serasa já emitidos. Novos pedidos ficam no Estúdio da Rica Pro. Consulte os [efeitos e as instruções de autorização](plugins/rica-pro/README.md).
 
 ## Agentes
 

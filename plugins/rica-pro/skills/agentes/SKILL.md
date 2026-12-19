@@ -36,4 +36,4 @@ No Estúdio, abra o cliente em Acompanhamento → Agentes e confira a estrutura 
 
 Para consultar a atividade, digite **@** na Central e selecione o agente da estrutura. Para editar, abra **Editar com a Rica**, descreva a mudança e confira a nova simulação antes de confirmar. A prévia do plugin não cria um rascunho na Central.
 
-Não programe contratações ou pagamentos. O pedido Serasa fica pendente até o titular revisar o valor e decidir na sessão autenticada da Rica.
+Não programe contratações ou pagamentos. No Serasa, limite-se à leitura autorizada de relatórios já emitidos. Não prepare nem agende novos pedidos.

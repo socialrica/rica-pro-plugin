@@ -11,7 +11,7 @@
     {
       "name": "rica-pro",
       "source": "./plugins/rica-pro",
-      "description": "Consulte a carteira, registre lançamentos e organize metas por cliente. Exclusões e mudanças sensíveis exigem aprovação na Rica. O titular revisa e autoriza o valor do Serasa na Rica.",
+      "description": "Consulte a carteira, registre lançamentos e organize metas por cliente. Exclusões e mudanças sensíveis exigem aprovação na Rica. Para o Serasa, consulte somente relatórios já emitidos.",
       "category": "productivity"
     }
   ]

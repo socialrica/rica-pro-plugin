@@ -37,13 +37,11 @@ Depois do login, chame `listar_clientes` de novo.
 - Mostre o cliente ou catálogo, o item, as dependências e o efeito e espere uma resposta afirmativa do planejador. Para remover, comece com `confirmar=false`. Entregue o link de revisão da Rica ao planejador. Ele entra com a própria conta e pode cancelar ou autorizar aquela ação. Só após a aprovação na Rica e a resposta afirmativa do planejador, repita os mesmos dados. Use `confirmar=true` apenas nas remoções. A autorização vale uma vez por até dez minutos. Uma resposta de revisão pendente não indica execução.
 - Separe o que é dado da Rica, o que é interpretação e o que é pergunta para o cliente. Recomendação de produto e orientação regulada ficam com o planejador.
 
-## Relatório Serasa e pagamentos
+## Relatórios Serasa já emitidos
 
-Com autorização para consultar a pessoa, use as ferramentas de leitura para ver os relatórios já emitidos. Para preparar uma nova consulta paga, mostre quem será consultado e quem paga. Aguarde o pedido explícito do usuário antes de chamar `solicitar_serasa_cliente`. A ferramenta grava uma proposta por até 24 horas. Não peça CPF, cartão, senha nem código na conversa. Se faltar CPF, o cadastro é feito na Rica.
+Com autorização para consultar a pessoa, use `listar_serasa_cliente` para localizar relatórios existentes e `obter_serasa_cliente` para ler os detalhes. Confira a pessoa e a data antes de comparar os resultados. Se não houver relatório, informe isso. Não use os dados para decidir crédito ou elegibilidade.
 
-O titular da estrutura recebe um aviso na web. Em **Conta › Consumo › Serasa**, ele pode recusar ou revisar o serviço, o beneficiário, o valor, a moeda, o pagador e o cartão. A autorização é dada na sessão autenticada da Rica. Um “sim” na conversa não autoriza pagamento. Depois do pagamento a Rica consulta a Serasa e salva o relatório na estrutura. Vale o limite de uma consulta por CPF a cada 30 dias. Não use o relatório para decidir crédito ou elegibilidade.
-
-Não trate uma proposta como compra concluída. Se as condições mudarem, solicite nova revisão. Nunca aprove por outra pessoa nem use automações para contratar serviços.
+O conector Pro só permite leitura do Serasa. Se pedirem um novo relatório, explique que o pedido é feito no Estúdio da Rica Pro. Não prepare propostas, não encaminhe para pagamento e não solicite CPF, cartão, senha ou código na conversa.
 
 ## Erros comuns
 
