@@ -34,3 +34,7 @@ Use a confirmação pedida pelo conector somente depois do consentimento explíc
 ## Revisão na Rica
 
 Mostre o cliente ou catálogo, o item, as dependências e o efeito e espere uma resposta afirmativa do planejador. Para remover, comece com `confirmar=false`. Entregue o link de revisão da Rica ao planejador. Ele entra com a própria conta e pode cancelar ou autorizar aquela ação. Só após a aprovação na Rica e a resposta afirmativa do planejador, repita os mesmos dados. Use `confirmar=true` apenas nas remoções. A autorização vale uma vez por até dez minutos. Uma resposta de revisão pendente não indica execução.
+
+## Conferência de lançamentos
+
+Use o resumo do período para totais. Para conferir a cobertura, use `modo=conferir` e `formato=resumo`. Para revisar cada item, use `formato=compacto` e siga `proximaConsulta` automaticamente enquanto `temMais`. Confira os IDs distintos com `totalEncontrado` e informe qualquer leitura incompleta. Para mudanças, use `modo=novidades`. Não peça à pessoa que controle páginas.

@@ -54,3 +54,7 @@ O conector Pro só permite leitura do Serasa. Se pedirem um novo relatório, exp
 | "Erro interno ao executar Rica Pro MCP. Referencia: …" | Falha na Rica. Tente novamente uma vez. Se repetir, mostre a referência ao planejador para que ele possa informá-la ao suporte oficial da Rica. |
 
 O que ainda não está na Rica Pro por aqui: criar ou editar pessoas, projetos, contas, cartões e eventos (investimentos e bens), gerar links de Open Finance e B3, enviar mensagens livres e criar cobranças. Metas podem programar avisos por push, WhatsApp ou e-mail. Nesses casos, diga onde fazer na Rica Pro em vez de tentar outra ferramenta.
+
+## Conferência de lançamentos
+
+Use o resumo do período para totais. Para conferir a cobertura, use `modo=conferir` e `formato=resumo`. Para revisar cada item, use `formato=compacto` e siga `proximaConsulta` automaticamente enquanto `temMais`. Confira os IDs distintos com `totalEncontrado` e informe qualquer leitura incompleta. Para mudanças, use `modo=novidades`. Não peça à pessoa que controle páginas.

@@ -4,6 +4,12 @@ Este repositório traz o plugin **Rica Pro**, para planejadores financeiros que 
 
 O [README do pacote](plugins/rica-pro) descreve o acesso aos dados e traz exemplos para usar na conversa.
 
+## Conferir lançamentos
+
+> Confira todos os lançamentos da Família Costa de setembro a dezembro.
+
+A Rica calcula os totais do período e orienta o assistente a buscar os detalhes restantes automaticamente. Se a leitura parar, o assistente deve informar o que ficou pendente. Depois, peça “O que mudou desde a última conferência desse período?”. A comparação usa os mesmos filtros no mesmo aplicativo por até 90 dias.
+
 ## Antes de conectar
 
 Consulte os clientes vinculados, prepare atendimentos e simule agentes. Crie e edite lançamentos, objetivos, categorias, caixas e templates. Essas gravações são imediatas. Exclusões, edição de realizações e criação ou edição de metas exigem aprovação na Rica. Metas podem programar mensagens. O plugin permite ler e comparar relatórios Serasa já emitidos. Novos pedidos ficam no Estúdio da Rica Pro. Consulte os [efeitos e as instruções de autorização](plugins/rica-pro/README.md).

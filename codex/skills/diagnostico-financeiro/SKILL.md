@@ -1,6 +1,6 @@
 ---
 name: diagnostico-financeiro
-description: Ajuda o planejador a montar o diagnóstico financeiro de um cliente da Rica Pro. Use para analisar fluxo de caixa, gastos, patrimônio, projeções e proteção de renda com dados cadastrados. Review a client’s finances, cash flow, savings and objectives.
+description: Confere lançamentos de um período e identifica mudanças desde a última conferência. Ajuda o planejador a montar o diagnóstico financeiro de um cliente da Rica Pro. Use para analisar fluxo de caixa, gastos, patrimônio, projeções e proteção de renda com dados cadastrados. Review a client’s finances, cash flow, savings and objectives.
 ---
 
 # Diagnóstico financeiro do cliente
@@ -13,7 +13,13 @@ Confirme o cliente na lista da carteira antes de consultar a estrutura. Use o re
 
 Consulte as análises de fluxo de caixa, categorização e distribuição. Mostre entradas e saídas por mês, principais categorias e saldo líquido por caixa. Separe o saldo do volume bruto movimentado. Entradas, investimentos e provisões somam ao saldo. Saídas descontam. Itens circulares e excluídos ficam fora.
 
-Detalhe categorias ou meses pela lista de lançamentos do cliente. Indique o intervalo de datas e use a opção compacta para períodos longos. Confira o total e a quantidade por mês e consulte as páginas seguintes apenas quando precisar de mais registros.
+Use `listar_lancamentos_cliente` com `clienteUsuarioId`, `dataInicio` e `dataFim`. Filtre por conta, pessoa, projeto, categoria ou `semCategoria` conforme o pedido. Para totais, use `formato=resumo` e, se útil, `agruparPor`. Use o resumo integral uma única vez, mantendo moedas separadas.
+
+Para conferir a cobertura do período, use `modo=conferir` e `formato=resumo`. O servidor processa todos os registros e guarda a referência. Diferencie essa contagem da revisão individual.
+
+Para revisar os itens um a um, use `modo=conferir` e `formato=compacto`, sem escolher um limite. Enquanto `temMais`, chame a mesma ferramenta com os argumentos de `proximaConsulta`, que já incluem a `continuacao`. Se os dados mudarem, descarte as páginas e reinicie. Só declare a leitura integral depois de contar tantos IDs distintos quanto `totalEncontrado`. Se a leitura parar ou faltar algum item, informe quantos foram lidos e quantos faltam. Resolva a paginação internamente, sem pedir ajuda à pessoa ou mostrar nomes técnicos.
+
+Para saber o que mudou, use `modo=novidades` com os mesmos filtros da conferência anterior ou informe `desde` para buscar eventos desde um dia específico. Separe importações, criações, alterações e mudanças de visibilidade. Se faltar uma referência, explique isso. A cobertura se refere ao que a Rica recebeu e pode mostrar. Não garanta que o banco enviou tudo.
 
 ## Patrimônio e proteção de renda
 

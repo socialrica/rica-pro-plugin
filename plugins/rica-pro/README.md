@@ -6,6 +6,12 @@ As análises apresentam informações da Rica. A avaliação profissional, as re
 
 É preciso ter uma assinatura ativa da Rica Pro. Cada planejador entra com a própria conta e vê só os clientes da sua carteira.
 
+## Conferir lançamentos
+
+> Confira todos os lançamentos da Família Costa de setembro a dezembro.
+
+A Rica calcula os totais do período e orienta o assistente a buscar os detalhes restantes automaticamente. Se a leitura parar, o assistente deve informar o que ficou pendente. Depois, peça “O que mudou desde a última conferência desse período?”. A comparação usa os mesmos filtros no mesmo aplicativo por até 90 dias.
+
 ## O que vem no plugin
 
 - **Conector Rica Pro** com as consultas e alterações da carteira autorizadas para o planejador.
