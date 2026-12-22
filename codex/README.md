@@ -37,7 +37,7 @@ O pacote contém instruções em texto e um conector remoto operado pela Social 
 
 ## Alterações e mensagens
 
-Os lançamentos são registros de planejamento. A criação pode acionar agentes configurados pelo cliente. Chamadas de criação e edição em geral gravam imediatamente, incluindo o nome de usuário do planejador, o Rica Confere, a reserva de emergência e o catálogo da consultoria. Mostre o destino e o efeito antes de pedir autorização.
+Os lançamentos são registros de planejamento. A criação pode acionar agentes configurados pelo cliente. Chamadas de criação e edição em geral gravam imediatamente, incluindo a Tag Rica do planejador, o Rica Confere, a reserva de emergência e o catálogo da consultoria. Mostre o destino e o efeito antes de pedir autorização.
 
 É possível excluir lançamentos, objetivos, realizações, metas, categorias, conceitos, caixas e templates. Essas exclusões exigem revisão na Rica. Editar uma realização também exige revisão, pois retirar o processo pode apagar metas vinculadas. Criar ou editar metas passa pela mesma revisão e pode programar avisos por push, WhatsApp ou e-mail ao cliente. Não há envio livre de mensagens pelo conector.
 

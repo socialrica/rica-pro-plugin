@@ -1,7 +1,7 @@
 {
   "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
   "name": "rica-pro",
-  "version": "1.0.17",
+  "version": "1.0.18",
   "description": "Consulte a carteira, registre lançamentos e organize metas por cliente. Exclusões e mudanças sensíveis exigem aprovação na Rica. Para o Serasa, consulte somente relatórios já emitidos.",
   "author": {
     "name": "Social Rica",
@@ -122,7 +122,7 @@
         "demo_recording_url": "https://genterica.blob.core.windows.net/arquivos/plugins/rica-pro/rica-pro-walkthrough-1.0.mp4"
       },
       "publication": {
-        "release_notes": "O Serasa no conector Rica Pro agora permite apenas consultar e comparar relatórios já emitidos. A ferramenta de preparar novos pedidos foi removida."
+        "release_notes": "A identificação pessoal agora se chama Tag Rica. O @ e as permissões anteriores continuam iguais."
       }
     }
   }
