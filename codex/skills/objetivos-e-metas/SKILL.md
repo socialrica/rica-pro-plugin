@@ -32,3 +32,7 @@ Mostre o cliente ou catálogo, o item, as dependências e o efeito e espere uma 
 ## Avisos
 
 Mostre o destinatário, o canal, os dias, o horário e a orientação. Os avisos podem gerar mensagens por push, WhatsApp ou e-mail. Espere a resposta explícita da pessoa antes de programar. Criar e editar metas e editar realizações exigem aprovação na Rica. Mostre a revisão e aguarde a aprovação e a resposta explícita antes de repetir os mesmos dados. Remover um processo pode apagar suas metas.
+
+## Pontos pessoais
+
+No fechamento dos ciclos, cada pessoa recebe até 100 pontos por dia. Os projetos indicam os responsáveis da meta financeira. Quando a meta é compartilhada, a nota é a mesma e o peso se divide entre os titulares distintos. A estrutura soma os resultados e mantém o histórico anterior separado. O ranking geral considera somente os pontos pessoais de quem entrou no clube. A consultoria não administra os clubes dos clientes.
