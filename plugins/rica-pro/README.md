@@ -1,6 +1,6 @@
 # Rica Pro
 
-O plugin Rica Pro é mantido pela Social Rica para planejadores financeiros adultos. Consulte e atualize a carteira da consultoria na Rica, incluindo estruturas de clientes, fluxo de caixa, patrimônio, objetivos, metas e lançamentos.
+A Social Rica mantém o plugin Rica Pro para consultores e planejadores financeiros adultos. Consulte e atualize a carteira da consultoria na Rica, incluindo estruturas de clientes, fluxo de caixa, patrimônio, objetivos, metas e lançamentos.
 
 As análises apresentam informações da Rica. A avaliação profissional, as recomendações de produtos e as decisões para cada cliente cabem ao planejador.
 
@@ -33,7 +33,7 @@ Para cortar o acesso, remova ou desconecte a Rica Pro no aplicativo.
 
 ## O que o plugin envia e recebe
 
-O pacote contém instruções em texto e um conector remoto operado pela Social Rica Ltda. As ferramentas enviam ao conector os dados necessários para cada consulta ou alteração autorizada. As respostas podem trazer dados financeiros dos clientes da carteira para a conversa, com e-mails mascarados. Tokens bancários, documentos completos e dados de pagamento ficam fora dessas respostas. O aplicativo de IA aplica suas próprias regras à conversa.
+O plugin usa o conector remoto da Social Rica Ltda. Os roteiros descrevem as ferramentas desse conector e os campos que elas recebem ou devolvem. O plugin não instala programas nem executa comandos locais. A cada consulta ou alteração autorizada, o aplicativo envia ao conector os dados necessários para atender ao pedido. As respostas podem trazer dados financeiros dos clientes da carteira para a conversa, com e-mails mascarados. Tokens bancários, documentos completos e dados de pagamento ficam fora dessas respostas. O aplicativo de IA aplica suas próprias regras à conversa.
 
 ## Alterações e mensagens
 
@@ -41,7 +41,7 @@ Os lançamentos são registros de planejamento. A criação pode acionar agentes
 
 É possível excluir lançamentos, objetivos, realizações, metas, categorias, conceitos, caixas e templates. Essas exclusões exigem revisão na Rica. Editar uma realização também exige revisão, pois retirar o processo pode apagar metas vinculadas. Criar ou editar metas passa pela mesma revisão e pode programar avisos por push, WhatsApp ou e-mail ao cliente. Não há envio livre de mensagens pelo conector.
 
-Mostre o cliente ou catálogo, o item, as dependências e o efeito e espere uma resposta afirmativa do planejador. Para remover, comece com `confirmar=false`. Entregue o link de revisão da Rica ao planejador. Ele entra com a própria conta e pode cancelar ou autorizar aquela ação. Só após a aprovação na Rica e a resposta afirmativa do planejador, repita os mesmos dados. Use `confirmar=true` apenas nas remoções. A autorização vale uma vez por até dez minutos. Uma resposta de revisão pendente não indica execução.
+Mostre o cliente ou catálogo, o item, as dependências e o efeito e espere uma resposta afirmativa do planejador. Para remover, comece com `confirmar=false`. Apresente ao planejador somente o link de revisão que a Rica devolver para aquela ação. O planejador entra com a própria conta e escolhe se autoriza ou cancela o pedido. Só após a aprovação na Rica e a resposta afirmativa do planejador, repita os mesmos dados. Use `confirmar=true` apenas nas remoções. A autorização vale uma vez por até dez minutos. Uma resposta de revisão pendente não indica execução.
 
 ## Relatórios Serasa já emitidos
 
@@ -66,8 +66,14 @@ Os arquivos deste plugin são distribuídos sob a licença MIT. O serviço Rica 
 
 ## Programação por fase
 
-Use `listar_metas_cliente` para consultar o planejamento do cliente selecionado e autorizado no atendimento. Em `programacaoFases`, localize a fase pelo nome e pelas datas. Se houver ambiguidade, peça a fase desejada. Relacione cada `metaId` à lista de metas. Apresente o nome, a quantidade de ciclos e o `valorProgramado` na moeda da estrutura, uma vez por meta. Não multiplique o valor pela quantidade de ciclos. A lista inclui metas manuais e metas que começaram em outra fase.
+A ferramenta `listar_metas_cliente` consulta o planejamento do cliente selecionado e autorizado no atendimento. Em `programacaoFases`, localize a fase pelo nome e pelas datas. Se houver ambiguidade, peça a fase desejada. Relacione cada `metaId` à lista de metas. Apresente o nome, a quantidade de ciclos e o `valorProgramado` na moeda da estrutura, uma vez por meta. Não multiplique o valor pela quantidade de ciclos. A lista inclui metas manuais e metas que começaram em outra fase.
 
-O período inclui as duas datas e considera o início de cada ciclo. O limite gravado substitui a previsão do mesmo dia. O valor realizado, o saldo transferido e o limite efetivo são outras medidas. Use `faseId`, `processoId` e `receitaId` da meta para explicar a origem, sem exibir IDs. Uma origem ausente não exclui a meta. Se a fase estiver ausente, informe que a programação não está disponível nessa consulta.
+O período inclui as duas datas e considera o início de cada ciclo. Quando há um limite gravado para uma data, ele substitui a previsão daquela data. O valor realizado, o saldo transferido e o limite efetivo são outras medidas. Explique a origem de cada meta pelo nome, sem expor identificadores. Use os campos da meta somente para localizar as referências correspondentes.
+
+- `faseId` identifica a fase de origem.
+- `processoId` indica o processo associado à meta.
+- `receitaId` identifica a receita, quando houver.
+
+Mantenha a meta na lista mesmo quando faltar uma referência. Se a fase consultada estiver ausente, informe que a programação não está disponível nessa consulta.
 
 Para fechar o orçamento, oriente a pessoa a conferir a prévia em Perfil → Orçamento → Programação na Rica. A distribuição pode completar saídas mesmo sem processos. Preserve as metas manuais. Não simule o fechamento criando metas uma a uma. Rascunhos pessoais de marcos ficam privados.
