@@ -4,7 +4,7 @@ O plugin Rica Pro é mantido pela Social Rica para planejadores financeiros adul
 
 As análises apresentam informações da Rica. A avaliação profissional, as recomendações de produtos e as decisões para cada cliente cabem ao planejador.
 
-É preciso ter uma assinatura ativa da Rica Pro. Cada planejador entra com a própria conta e vê só os clientes da sua carteira.
+Para usar a Rica Pro, é preciso ter uma assinatura ativa. Cada profissional entra com a própria conta e vê só os clientes da sua carteira.
 
 ## Conferir lançamentos
 
@@ -47,7 +47,7 @@ Mostre o cliente ou catálogo, o item, as dependências e o efeito e espere uma 
 
 Com autorização para consultar a pessoa, use `listar_serasa_cliente` para localizar relatórios existentes e `obter_serasa_cliente` para ler os detalhes. Confira a pessoa e a data antes de comparar os resultados. Se não houver relatório, informe isso. Não use os dados para decidir crédito ou elegibilidade.
 
-O conector Pro só permite leitura do Serasa. Se pedirem um novo relatório, explique que o pedido é feito no Estúdio da Rica Pro. Não prepare propostas, não encaminhe para pagamento e não solicite CPF, cartão, senha ou código na conversa.
+Na Rica Pro, o conector só permite consultar relatórios Serasa já emitidos. Se pedirem um novo relatório, explique que o pedido é feito no Estúdio. Não prepare propostas, não encaminhe para pagamento e não solicite CPF, cartão, senha ou código na conversa.
 
 ## Agentes
 
@@ -56,7 +56,7 @@ Consulte agentes da consultoria ou de um cliente e prepare uma simulação para 
 ## Experimente na conversa
 
 - Simule para Marina da Família Costa um agente que pergunte pelo WhatsApp o que ela comprou quando aparecer Pix no nome do lançamento e reavalie a categoria com a resposta.
-- Liste meus clientes na Rica Pro.
+- Quais clientes estão na minha carteira de consultoria?
 - Prepare a pauta da reunião com a Família Costa para este mês, sem alterar nada.
 - Compare os gastos da Família Costa com restaurantes nos últimos três meses.
 

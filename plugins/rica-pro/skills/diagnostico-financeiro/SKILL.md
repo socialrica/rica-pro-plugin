@@ -1,6 +1,6 @@
 ---
 name: diagnostico-financeiro
-description: Confere lançamentos de um período e identifica mudanças desde a última conferência. Ajuda o planejador a montar o diagnóstico financeiro de um cliente da Rica Pro. Use para analisar fluxo de caixa, gastos, patrimônio, projeções e proteção de renda com dados cadastrados. Review a client’s finances, cash flow, savings and objectives.
+description: Confere lançamentos de um período e identifica mudanças desde a última conferência. Na Rica Pro, ajuda o consultor a preparar o diagnóstico financeiro de cada cliente. Use para analisar fluxo de caixa, gastos, patrimônio, projeções e proteção de renda com dados cadastrados. Review a client’s finances, cash flow, savings and objectives.
 ---
 
 # Diagnóstico financeiro do cliente

@@ -41,13 +41,13 @@ Depois do login, chame `listar_clientes` de novo.
 
 Com autorização para consultar a pessoa, use `listar_serasa_cliente` para localizar relatórios existentes e `obter_serasa_cliente` para ler os detalhes. Confira a pessoa e a data antes de comparar os resultados. Se não houver relatório, informe isso. Não use os dados para decidir crédito ou elegibilidade.
 
-O conector Pro só permite leitura do Serasa. Se pedirem um novo relatório, explique que o pedido é feito no Estúdio da Rica Pro. Não prepare propostas, não encaminhe para pagamento e não solicite CPF, cartão, senha ou código na conversa.
+Na Rica Pro, o conector só permite consultar relatórios Serasa já emitidos. Se pedirem um novo relatório, explique que o pedido é feito no Estúdio. Não prepare propostas, não encaminhe para pagamento e não solicite CPF, cartão, senha ou código na conversa.
 
 ## Erros comuns
 
 | Mensagem | O que dizer ao planejador |
 | --- | --- |
-| "Voce ainda nao tem um PlanoAssinante ativo no Rica Pro…" | A conta não tem assinatura ativa da Rica Pro. Regularize em Configurações da conta na Rica Pro. Afiliado de Office: fale com o responsável pelo Office. |
+| "Voce ainda nao tem um PlanoAssinante ativo no Rica Pro…" | A conta não tem assinatura ativa. Na Rica Pro, regularize a assinatura em Configurações da conta. Afiliado de Office: fale com o responsável pelo Office. |
 | "Cliente nao encontrado ou nao vinculado ao planejador autenticado." | O cliente não está na carteira ou o identificador estava errado. Liste os clientes de novo e escolha da lista. |
 | "Escopo insuficiente para executar … Requer clientes:write." | A conexão foi autorizada só para consulta. Desconecte a Rica Pro e conecte de novo, aceitando consulta e alteração. |
 | Revisão necessária | A ação não foi executada. Espere a decisão do planejador na Rica. |

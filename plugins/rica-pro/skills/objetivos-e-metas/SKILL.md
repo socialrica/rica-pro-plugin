@@ -1,6 +1,6 @@
 ---
 name: objetivos-e-metas
-description: Ajuda o planejador a consultar, criar e ajustar objetivos, realizações e metas financeiras ou de hábito de um cliente da Rica Pro. Use também para acompanhar o ciclo atual ou remover um item após confirmação. Manage client objectives, goals and habits.
+description: Na Rica Pro, ajuda o planejador a consultar, criar e ajustar objetivos, realizações e metas financeiras ou de hábito de um cliente da carteira. Use também para acompanhar o ciclo atual ou remover um item após confirmação. Manage client objectives, goals and habits.
 ---
 
 # Objetivos, realizações e metas

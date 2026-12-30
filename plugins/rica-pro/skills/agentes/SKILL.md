@@ -1,6 +1,6 @@
 ---
 name: agentes
-description: Consultar agentes da consultoria ou de um cliente e simular uma rotina para pessoas desse cliente na Rica Pro. Use quando pedirem um agente, uma automação recorrente, uma pergunta por WhatsApp após um Pix ou ajuda para criar, editar ou ativar uma rotina na Central da Rica.
+description: Na Rica Pro, consulte os agentes da consultoria ou de um cliente e simule uma rotina para as pessoas desse cliente. Use quando pedirem um agente, uma automação recorrente, uma pergunta por WhatsApp após um Pix ou ajuda para criar, editar ou ativar uma rotina na Central da Rica.
 ---
 
 # Agentes no chat da Rica

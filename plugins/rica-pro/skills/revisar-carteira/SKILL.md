@@ -9,7 +9,7 @@ Responda no idioma da conversa. Use os nomes de categorias e caixas (budget grou
 
 ## Levantar as prioridades
 
-Comece pela lista de clientes da Rica Pro. Informe quantos clientes foram encontrados e use a identificação dessa lista para associar cada informação ao cliente certo. Consulte apenas os dados que ajudam a responder ao pedido.
+Na Rica Pro, comece pela lista de clientes da consultoria. Informe quantos clientes foram encontrados e use a identificação dessa lista para associar cada informação ao cliente certo. Consulte apenas os dados que ajudam a responder ao pedido.
 
 - Para metas, veja o progresso no ciclo atual e a distribuição das despesas.
 - Para falta de movimento, verifique quantos lançamentos o cliente teve nos últimos 30 dias.
@@ -22,4 +22,4 @@ Em carteiras grandes, revise os clientes por grupos. Informe quantos ainda falta
 
 Apresente um resumo curto por cliente, com os casos mais urgentes primeiro. Para cada prioridade, indique a ação da semana, o motivo e onde o planejador pode agir na Rica Pro, como Nexo, Estúdio ou Acompanhamento.
 
-Mantenha a revisão em modo de leitura. O planejador decide quais ações executar, envia as próprias mensagens e gerencia agentes e lembretes na Rica Pro. Para assinaturas, use apenas as informações disponíveis, sem solicitar dados de pagamento.
+Mantenha a revisão em modo de leitura. Na Rica Pro, o planejador decide quais ações executar, envia as próprias mensagens e gerencia agentes e lembretes. Para assinaturas, use apenas as informações disponíveis, sem solicitar dados de pagamento.
