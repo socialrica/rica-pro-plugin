@@ -145,7 +145,9 @@ def conferir_url(url, campo):
         pass
     erros.append(f"{campo}: informe uma URL HTTPS direta, sem credenciais, parâmetros ou fragmento")
 
-links_manifesto = {("homepage",), ("privacyPolicyUrl",), ("repository",), ("author", "url")}
+links_diretorio = ("documentationUrl", "supportUrl", "privacyPolicyUrl", "termsOfServiceUrl")
+links_manifesto = {(campo,) for campo in ("homepage", "repository", *links_diretorio)}
+links_manifesto.add(("author", "url"))
 
 def conferir_manifesto(valor, campos=()):
     if isinstance(valor, dict):
@@ -162,8 +164,8 @@ def conferir_manifesto(valor, campos=()):
             conferir_texto(valor, origem)
 
 conferir_manifesto(claude)
-for campo in ("homepage", "privacyPolicyUrl", "repository"):
-    if not claude.get(campo):
+for campo in ("homepage", "repository", *links_diretorio):
+    if not isinstance(claude.get(campo), str) or not claude[campo]:
         erros.append(f"manifesto do Claude sem {campo}")
 if isinstance(url_c, str):
     conferir_url(url_c, "conector do Claude")

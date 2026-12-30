@@ -1,21 +1,26 @@
 {
   "name": "rica-pro",
   "displayName": "Rica Pro",
-  "version": "1.0.20",
-  "description": "Consulte a carteira, registre lançamentos e organize metas por cliente. Exclusões e mudanças sensíveis exigem aprovação na Rica. Para o Serasa, consulte somente relatórios já emitidos.",
+  "version": "1.0.21",
+  "description": "Para consultores e planejadores financeiros. Analise as finanças dos clientes, prepare reuniões e acompanhe metas com a Rica Pro.",
   "author": {
     "name": "Social Rica",
     "url": "https://rica.com.br"
   },
   "homepage": "https://base.pro.rica.com.br/mcp-rica-pro",
+  "documentationUrl": "https://base.pro.rica.com.br/mcp-rica-pro",
+  "supportUrl": "https://base.pro.rica.com.br/ajuda",
   "privacyPolicyUrl": "https://socialrica.com.br/politicadeprivacidade",
+  "termsOfServiceUrl": "https://socialrica.com.br/termosdeuso",
   "repository": "https://github.com/socialrica/rica-pro-plugin",
   "license": "MIT",
   "keywords": [
     "rica",
+    "rica pro",
     "planejamento financeiro",
-    "planejador",
     "consultoria financeira",
+    "consultor financeiro",
+    "planejador financeiro",
     "finanças pessoais"
   ]
 }
