@@ -1,7 +1,7 @@
 {
   "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
   "name": "rica-pro",
-  "version": "1.0.19",
+  "version": "1.0.20",
   "description": "Consulte a carteira, registre lançamentos e organize metas por cliente. Exclusões e mudanças sensíveis exigem aprovação na Rica. Para o Serasa, consulte somente relatórios já emitidos.",
   "author": {
     "name": "Social Rica",
@@ -122,7 +122,7 @@
         "demo_recording_url": "https://genterica.blob.core.windows.net/arquivos/plugins/rica-pro/rica-pro-walkthrough-1.0.mp4"
       },
       "publication": {
-        "release_notes": "A estrutura soma os pontos das pessoas responsáveis pelas metas. O atendimento continua sem acesso a clubes pessoais dos clientes."
+        "release_notes": "Consulte quanto está programado em cada fase. Cada meta aparece uma vez, com o valor dos ciclos da fase e a origem da programação."
       }
     }
   }

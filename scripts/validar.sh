@@ -203,6 +203,11 @@ for caminho in sorted(plugin.rglob("*")):
 if arquivos > 512:
     erros.append("o pacote do Claude passa de 512 arquivos")
 
+orientacao = (plugin / "skills/objetivos-e-metas/SKILL.md").read_text()
+for campo in ("listar_metas_cliente", "programacaoFases", "valorProgramado", "metaId", "faseId", "receitaId", "processoId"):
+    if campo not in orientacao:
+        erros.append("programação por fase sem " + campo)
+
 if erros:
     print("\n".join("✗ " + e for e in erros)); sys.exit(1)
 print(f"✔ manifestos, conector e {len(skills)} skills conferidos")
