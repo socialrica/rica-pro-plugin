@@ -1,6 +1,6 @@
 ---
 name: objetivos-e-metas
-description: Ajuda o planejador a consultar, criar e ajustar objetivos, realizações e metas financeiras ou de hábito de um cliente da Rica Pro. Use também para acompanhar o ciclo atual ou remover um item após confirmação. Manage client objectives, goals and habits.
+description: Na Rica Pro, ajuda o planejador a consultar, criar e ajustar objetivos, realizações e metas financeiras ou de hábito de um cliente da carteira. Use também para acompanhar o ciclo atual ou remover um item após confirmação. Manage client objectives, goals and habits.
 ---
 
 # Objetivos, realizações e metas
@@ -27,7 +27,7 @@ Em caso de erro de validação, mostre a mensagem da Rica, confira o item ou o c
 
 ## Revisão na Rica
 
-Mostre o cliente ou catálogo, o item, as dependências e o efeito e espere uma resposta afirmativa do planejador. Para remover, comece com `confirmar=false`. Entregue o link de revisão da Rica ao planejador. Ele entra com a própria conta e pode cancelar ou autorizar aquela ação. Só após a aprovação na Rica e a resposta afirmativa do planejador, repita os mesmos dados. Use `confirmar=true` apenas nas remoções. A autorização vale uma vez por até dez minutos. Uma resposta de revisão pendente não indica execução.
+Mostre o cliente ou catálogo, o item, as dependências e o efeito e espere uma resposta afirmativa do planejador. Para remover, comece com `confirmar=false`. Apresente ao planejador somente o link de revisão que a Rica devolver para aquela ação. O planejador entra com a própria conta e escolhe se autoriza ou cancela o pedido. Só após a aprovação na Rica e a resposta afirmativa do planejador, repita os mesmos dados. Use `confirmar=true` apenas nas remoções. A autorização vale uma vez por até dez minutos. Uma resposta de revisão pendente não indica execução.
 
 ## Avisos
 
@@ -35,12 +35,18 @@ Mostre o destinatário, o canal, os dias, o horário e a orientação. Os avisos
 
 ## Pontos pessoais
 
-No fechamento dos ciclos, cada pessoa recebe até 100 pontos por dia. Os projetos indicam os responsáveis da meta financeira. Quando a meta é compartilhada, a nota é a mesma e o peso se divide entre os titulares distintos. A estrutura soma os resultados e mantém o histórico anterior separado. O ranking geral considera somente os pontos pessoais de quem entrou no clube. A consultoria não administra os clubes dos clientes.
+No fechamento dos ciclos, o limite diário é de 100 pontos por pessoa. Os projetos indicam os responsáveis da meta financeira. Quando a meta é compartilhada, a nota é a mesma e o peso se divide entre os titulares distintos. A estrutura soma os resultados e mantém o histórico anterior separado. O ranking geral considera somente os pontos pessoais de quem entrou no clube. A consultoria não administra os clubes dos clientes.
 
 ## Programação por fase
 
-Use `listar_metas_cliente` para consultar o planejamento do cliente selecionado e autorizado no atendimento. Em `programacaoFases`, localize a fase pelo nome e pelas datas. Se houver ambiguidade, peça a fase desejada. Relacione cada `metaId` à lista de metas. Apresente o nome, a quantidade de ciclos e o `valorProgramado` na moeda da estrutura, uma vez por meta. Não multiplique o valor pela quantidade de ciclos. A lista inclui metas manuais e metas que começaram em outra fase.
+Confirme o cliente selecionado e a autorização de consulta antes de usar a ferramenta `listar_metas_cliente` do conector. Em `programacaoFases`, localize a fase pelo nome e pelas datas. Se houver ambiguidade, peça a fase desejada. Relacione cada `metaId` à lista de metas. Apresente o nome, a quantidade de ciclos e o `valorProgramado` na moeda da estrutura, uma vez por meta. Não multiplique o valor pela quantidade de ciclos. A lista inclui metas manuais e metas que começaram em outra fase.
 
-O período inclui as duas datas e considera o início de cada ciclo. O limite gravado substitui a previsão do mesmo dia. O valor realizado, o saldo transferido e o limite efetivo são outras medidas. Use `faseId`, `processoId` e `receitaId` da meta para explicar a origem, sem exibir IDs. Uma origem ausente não exclui a meta. Se a fase estiver ausente, informe que a programação não está disponível nessa consulta.
+O período inclui as duas datas e considera o início de cada ciclo. Quando há um limite gravado para uma data, ele substitui a previsão daquela data. O valor realizado, o saldo transferido e o limite efetivo são outras medidas. Explique a origem de cada meta pelo nome, sem expor identificadores. Use os campos da meta somente para localizar as referências correspondentes.
+
+- `faseId` identifica a fase de origem.
+- `processoId` indica o processo associado à meta.
+- `receitaId` identifica a receita, quando houver.
+
+Mantenha a meta na lista mesmo quando faltar uma referência. Se a fase consultada estiver ausente, informe que a programação não está disponível nessa consulta.
 
 Para fechar o orçamento, oriente a pessoa a conferir a prévia em Perfil → Orçamento → Programação na Rica. A distribuição pode completar saídas mesmo sem processos. Preserve as metas manuais. Não simule o fechamento criando metas uma a uma. Rascunhos pessoais de marcos ficam privados.

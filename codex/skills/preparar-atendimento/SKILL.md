@@ -1,6 +1,6 @@
 ---
 name: preparar-atendimento
-description: Prepara a pauta e o resumo de um atendimento para o planejador da Rica Pro. Use quando ele pedir dados para uma reunião, prioridades para discutir ou uma mensagem de acompanhamento. Prepare a financial planning meeting with a client.
+description: Na Rica Pro, prepara a pauta e o resumo da reunião do planejador financeiro com o cliente. Use quando ele pedir dados para uma reunião, prioridades para discutir ou uma mensagem de acompanhamento. Prepare a financial planning meeting with a client.
 ---
 
 # Preparar e conduzir um atendimento
